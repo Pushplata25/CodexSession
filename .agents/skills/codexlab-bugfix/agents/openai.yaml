@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodexLab Bug Fix"
+  short_description: "Reproduce bugs, add regression tests, and verify fixes"
+  default_prompt: "Use $codexlab-bugfix to reproduce the reported bug, add a failing regression test, fix the application, and run the relevant tests without committing."
